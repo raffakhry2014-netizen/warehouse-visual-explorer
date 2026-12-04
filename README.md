@@ -32,11 +32,11 @@ A **single HTML file** that turns location data into a picture everyone understa
 |---|---|---|
 | 🗺️ | **2D occupancy map** (top view) | Where are aisles, gates and free locations? |
 | 🧊 | **3D interactive racks** | How full is each level? Where does the stock really sit? |
-| 🔎 | **Location & article search** | Where is `009-150-005`? Where else is article `B-1043`? |
+| 🔎 | **Location & article search** | Where is `009-350-005`? Where else is article `B-1043`? |
 | 🟩 | **Modes: stock · free locations · same article** | Free space at a glance, spread-out articles at a glance |
 | 🎨 | **Colouring by customer or fill level** | Which customer uses which zone? |
 | 📡 | **Live feed (simulated)** | Picks and put-aways appearing in real time |
-| 🌍 | **Multilingual UI** | German · English · Persian |
+| 🌍 | **Multilingual UI** | 12 languages: Deutsch · English · فارسی · العربية · Español · Français · Italiano · 日本語 · 한국어 · Shqip · Türkçe · 中文 |
 
 <div align="center">
 <img src="screenshot-2d.png" alt="2D occupancy map" width="900">
